@@ -1,5 +1,7 @@
 ## Salary Data Analysis
 
+It is an end to end Salary Data Analysis build on Microsoft Excel with a Power BI dashboard. It is to identify the driving factor of employee compensation. Employee compensation is identified by age, years of experience, gender, and education level. The findings are translated into HR/Compensation recommendations.
+
 1. [Dataset](https://github.com/n1sarga/Salary_Data_Analysis/blob/main/Dataset/Salary_Data.xlsx)
 2. Data Cleaning:
    <ul>
@@ -28,7 +30,7 @@
    [Documentation](https://github.com/n1sarga/Salary_Data_Analysis/blob/main/Documentation/3.%20Descriptive_Analysis.md) || [Report](https://github.com/n1sarga/Salary_Data_Analysis/tree/main/Reports/3.%20Descriptive_Analysis)
 5. Regression Analysis
    <ul>
-     <li>Problem Defination</li>
+     <li>Problem Definition</li>
      <li>Encoding</li>
      <li>Regression</li>
      <li>Result Analysis</li>
